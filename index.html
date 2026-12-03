@@ -2975,3 +2975,69 @@ let was=false;function tick(){const show=v.enabled&&!paused&&$('settings').hidde
 #fpSkillPanel button{position:static!important;inset:auto!important;transform:none!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;width:auto!important;height:28px!important;min-width:42px!important;min-height:0!important;max-height:30px!important;max-width:100%!important;padding:3px 7px!important;border-radius:5px!important;font-size:11px!important;line-height:1!important;flex:none!important;white-space:nowrap!important;box-shadow:none!important;background:#31566b!important;color:white!important;border:1px solid #719bad!important}
 #fpSkillPanel button:disabled{opacity:.65!important}
 </style>
+
+
+<style id="fpPopSplash20261203">
+:root{--fp-shell:#f7f5eb;--fp-panel:#fffdf5;--fp-raised:#e5e8e3;--fp-line:#252630;--fp-text:#252630;--fp-muted:#555963;--fp-orange:#ff9850;--fp-orange-bright:#ffb36c;--fp-cool:#28c9ee}
+:is(#lobby,#settings,#growthPanel,#fp152Equip,#fp16Ship,#fp39Menu,#fp38Vault,#fpDungeonModal,#fpSkillPanel,#fpPlusPanel){background:radial-gradient(circle at 2px 2px,#2526300b 1px,transparent 1.5px) 0 0/12px 12px,#f7f5eb!important;color:#252630!important;border:2px solid #252630!important;border-radius:9px 3px 12px 4px!important;box-shadow:5px 5px 0 #252630!important}
+:is(#growthPanel,#fp152Equip,#fp16Ship,#fp38Vault,#settings) header{background:#252630!important;color:#fffdf5!important;border:0!important;border-bottom:4px solid #28c9ee!important;padding-inline:10px!important;box-shadow:none!important}
+:is(#growthPanel,#fp152Equip,#fp16Ship,#fp38Vault,#settings) header h2{color:#fffdf5!important;text-shadow:none!important;border:0!important;font-weight:900!important}
+:is(#lobby,#settings,#growthPanel,#fp152Equip,#fp16Ship,#fp39Menu,#fp38Vault,#fpDungeonModal,#fpSkillPanel,#resultCard,#fp39Bar) button{background:#fffdf5!important;color:#252630!important;border:2px solid #252630!important;border-radius:5px 12px 4px 9px!important;box-shadow:2px 3px 0 #252630!important;text-shadow:none!important;font-weight:800!important;transition:scale .1s,background-color .1s;}
+:is(#lobby,#settings,#growthPanel,#fp152Equip,#fp16Ship,#fp39Menu,#fp38Vault,#fpDungeonModal,#fpSkillPanel,#resultCard,#fp39Bar) button:active:not(:disabled){scale:.96;box-shadow:none!important}
+:is(#lobby,#settings,#growthPanel,#fp152Equip,#fp16Ship,#fp39Menu,#fp38Vault,#fpDungeonModal,#fpSkillPanel,#resultCard,#fp39Bar) button:is(.active,.selected,[aria-selected=true],[aria-pressed=true]){background:#ffe34b!important;color:#252630!important;border-color:#252630!important;outline:2px solid #252630;outline-offset:-2px}
+#lobby #battleStart,#fp39Menu #fp39Explore,#resultCard #resultHome,#growthPanel #fpUnifiedEquip:not(:disabled),#fpDungeonModal #fpDungeonEnter{background:#28c9ee!important;color:#252630!important}#fp39Menu #fp39Fire{background:#ff9850!important;color:#252630!important}
+body.freeLobby #fp39Bar{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;gap:8px!important;padding:4px 8px!important}
+body.freeLobby #fp39Bar button{background:#fffdf5!important;color:#252630!important;border:2px solid #252630!important;border-radius:5px 12px 4px 9px!important;box-shadow:3px 3px #252630!important;min-height:38px!important}
+body.freeLobby #fp39Bar button[data-f=map]{background:#28c9ee!important}body.freeLobby #fp312Action{background:#ffe34b!important;color:#252630!important;border:2px solid #252630!important;box-shadow:3px 3px #252630!important}
+#fp39Bar button[data-f]::before{color:#252630!important}
+#fp39Menu h2,#fpSkillPanel h2{background:#252630!important;color:#fffdf5!important;padding:5px 12px!important;width:fit-content;border-radius:3px 12px 3px 3px;letter-spacing:.02em}
+#fp39Menu .fp39Modes{position:sticky;bottom:0;background:#f7f5eb;padding:6px 0;z-index:2}
+#fp39Menu #fp39Islands button{background:#fffdf5!important;color:#252630!important}#fp39Menu #fp39Islands button.selected{background:#ffe34b!important}
+#fp39Menu #fp39Desc,#fp39Menu #fp314Info,#fp39Menu .fp314Caption{color:#252630!important}
+#fp16Rooms article,#fpSkillPanel .fpSkillRow,#fpWeaponFilters,#fp38Detail,#fpRight370 #fpGearInfo,#settings main{background:#fffdf5!important;color:#252630!important;border-color:#252630!important;border-radius:5px!important;box-shadow:none!important}
+#fp16Rooms article p,#fpSkillPanel .fpSkillRow small{color:#555963!important}
+#fp152Equip .eqCard{background:#fffdf5!important;color:#252630!important;border:2px solid #252630!important;box-shadow:none!important}#fp152Equip .eqCard:is(.active,.selected){background:#ffe34b!important}#fp152Equip .eqCard small{color:#555963!important}
+#fp152Equip .eqDetail{background:#fffdf5!important;color:#252630!important}#fp152Equip .eqDetail :is(h3,p,small){color:#252630!important}#fp152Equip .eqPreview{background:#d8f3f8!important;border-radius:5px!important}
+#fp396Title{background-color:#28c9ee!important;background-image:radial-gradient(ellipse at 85% 15%,#ffe34b 0 14%,transparent 15%),radial-gradient(circle at 2px 2px,#25263022 1px,transparent 2px)!important;background-size:auto,14px 14px!important}
+#fp396Title h1,#lobby h1{color:#fffdf5!important;-webkit-text-stroke:1px #252630;text-shadow:4px 5px #252630!important;font-weight:1000!important;letter-spacing:-.04em!important}
+#fp396Title .brand,#fp396Title .sub,#fp396Title .hint,#fp396Title .ver{color:#252630!important;text-shadow:none!important}#fp396Play{background:#ffe34b!important;color:#252630!important;border:3px solid #252630!important;box-shadow:4px 5px #252630!important;border-radius:6px 18px 5px 12px!important}
+#lobby .hqNote,#lobby .menuLabel{color:#252630!important}#lobby .hqNote{display:none!important}
+#resultCard{background:#fffdf5!important;color:#252630!important;border:3px solid #252630!important;border-radius:6px 16px 5px 10px!important;box-shadow:5px 5px #252630!important}#resultCard .resultBanner{background:#28c9ee!important;color:#252630!important;border-radius:4px!important}#resultCard .resultBanner :is(h1,small,span){color:#252630!important;text-shadow:none!important}#resultCard .resultReward,#resultCard .stat{background:#252630!important;color:#fffdf5!important;border-radius:4px!important}#resultCard .resultReward b{color:#ffe34b!important}
+#water{background:#252630!important;border:2px solid #fffdf5!important;border-radius:4px!important}#waterbar{background:#28c9ee!important}#fpPlayerHUD13 .fpHp13 i{background:#ff9850!important}#fpPlayerHUD13 .fpXp13 i{background:#28c9ee!important}
+#fpRaidHud,#fpDungeonHUD{background:#252630e8!important;color:#fffdf5!important;border:2px solid #fffdf5!important;border-radius:5px 12px 4px 8px!important;box-shadow:none!important}
+@media(prefers-reduced-motion:reduce){button{transition:none!important}}
+</style>
+
+<style id="fpPopSplashLayoutFix">
+#fp311Gate:not([hidden]),#fp396Title:not([hidden]){box-sizing:border-box!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;text-align:center!important;padding:12px 24px!important;gap:clamp(5px,calc(var(--fpH)*.025),12px)!important;background:radial-gradient(circle at 2px 2px,#25263018 1px,transparent 2px) 0 0/14px 14px,#69d2ed!important;color:#252630!important;overflow:hidden!important}
+#fp311Gate[hidden],#fp396Title[hidden]{display:none!important}
+#fp311Gate h2,#fp396Title h1{position:static!important;margin:0!important;color:#fffdf5!important;-webkit-text-fill-color:#fffdf5!important;-webkit-text-stroke:1px #252630!important;text-shadow:3px 4px #252630!important;font-size:clamp(28px,calc(var(--fpH)*.18),64px)!important;line-height:1.1!important;letter-spacing:-.04em!important;transform:none!important}
+#fp311Gate button,#fp396Title #fp396Play{position:static!important;width:auto!important;max-width:90%!important;height:auto!important;min-height:36px!important;padding:8px 24px!important;background:#ffe34b!important;color:#252630!important;border:2px solid #252630!important;border-radius:5px 12px 5px 9px!important;box-shadow:3px 3px #252630!important;animation:none!important;transform:none!important;font-size:clamp(13px,calc(var(--fpH)*.05),20px)!important}
+#fp311Gate #fp311Silent{background:#fffdf5!important}#fp311Gate #fp311Status{color:#252630!important;font-size:11px!important;max-width:90%!important}
+#fp396Title .brand,#fp396Title .sub,#fp396Title .hint{position:static!important;transform:none!important;margin:0!important;color:#252630!important}#fp396Title .ver{color:#252630!important}
+#settings:not([hidden]){position:absolute!important;inset:0!important;z-index:20000!important;box-sizing:border-box!important;padding:6px 10px!important;overflow:hidden!important;box-shadow:none!important}
+#settings article{height:100%!important;min-height:0!important;max-width:none!important;grid-template-rows:auto auto minmax(0,1fr) auto!important;gap:5px!important}#settings main{min-height:0!important;overflow:auto!important;padding:6px 10px!important}#settings nav button{min-height:30px!important;height:34px!important;font-size:12px!important}#settings header button,#settings footer button{min-height:28px!important;height:auto!important;padding:5px 9px!important}#settings label{min-height:30px!important;padding:4px 0!important}#settings output,#settings footer span{color:#46505b!important}#settings nav small{color:#46505b!important}
+body:has(#settings:not([hidden])) #fp39Bar,body:has(#settings:not([hidden])) #fp313Goal,body:has(#settings:not([hidden])) #fp312Action,body:has(#settings:not([hidden])) #fp39Stats{visibility:hidden!important;pointer-events:none!important}
+</style>
+
+<style id="fpSettingsClean">
+#settings:not([hidden]){background:#f7f5eb!important;border:0!important;border-radius:0!important;padding:5px 8px!important;touch-action:pan-y!important}
+#settings article{display:grid!important;grid-template-rows:32px 29px minmax(0,1fr) 27px!important;gap:4px!important;width:100%!important;padding:0!important;overflow:hidden!important}
+#settings header{min-height:0!important;height:32px!important;padding:0 8px!important;border-bottom:2px solid #28c9ee!important;gap:5px!important}
+#settings header h2{font-size:16px!important;line-height:1!important;margin:0!important}
+#settings header small,#settings nav small{display:none!important}
+#settings nav{gap:4px!important;min-height:0!important;grid-template-columns:repeat(5,minmax(0,1fr))!important}
+#settings article button{box-sizing:border-box!important;position:relative!important;inset:auto!important;transform:none!important;min-width:0!important;min-height:0!important;height:27px!important;max-height:27px!important;padding:2px 8px!important;font-size:12px!important;line-height:1.1!important;border:1px solid #a9b3ba!important;border-radius:5px!important;box-shadow:none!important;outline:none!important;background:#fffdf5!important;color:#252630!important;white-space:nowrap!important}
+#settings nav button{width:100%!important;height:29px!important;max-height:29px!important;background:#e6e9e8!important;border:0!important}
+#settings nav button[aria-selected=true]{background:#28c9ee!important;color:#182b35!important;border:0!important}
+#settings main{padding:4px 9px!important;border:1px solid #d2d8d8!important;overflow-y:auto!important;overflow-x:hidden!important;touch-action:pan-y!important;min-height:0!important;max-height:none!important;scrollbar-width:thin}
+#settings .optgroup:not([hidden]){padding:0!important;margin:0!important;min-height:0!important}
+#settings .quickActions{display:flex!important;flex-wrap:nowrap!important;gap:5px!important;margin:3px 0!important}
+#settings .quickActions button{flex:1!important;width:auto!important}
+#settings label{min-height:30px!important;height:auto!important;padding:3px 0!important;margin:0!important;font-size:12px!important;line-height:1.2!important;border-bottom:1px solid #dce0df!important;color:#252630!important;box-sizing:border-box!important}
+#settings input[type=checkbox]{width:44px!important;height:22px!important;min-height:0!important;margin:0!important;border-width:1px!important;border-radius:11px!important}
+#settings input[type=checkbox]:before{font-size:10px!important}
+#settings footer{height:27px!important;min-height:0!important;padding:0!important}
+#settings footer span{font-size:10px!important}
+#settings #closeSettings{font-size:20px!important;width:30px!important;padding:0!important}
+</style>
