@@ -4938,3 +4938,12 @@ add('JSONファイルをダウンロード',()=>{try{const url=URL.createObjectU
 add('JSONを貼り付けて復元',()=>{area.hidden=false;area.value='';area.placeholder='バックアップJSONをここに貼り付け';apply.hidden=false;area.focus();status.textContent='貼り付け後、復元を実行してください。'});
 const apply=add('貼り付けたデータを復元',()=>{if(!area.value.trim()){status.textContent='JSONを貼り付けてください。';return}window.fi523RestoreText(area.value)});apply.hidden=true;
 })();</script>
+
+<style id="fi531HomeControls">
+body.freeLobby #assistOpen#assistOpen:not([hidden]){width:72px!important;height:72px!important;min-width:72px!important;min-height:72px!important;max-width:none!important;max-height:none!important;touch-action:manipulation!important;box-sizing:border-box!important}
+body.freeLobby #fp39Bar #fpFoldToggle#fpFoldToggle{width:82px!important;min-width:82px!important;height:44px!important;min-height:44px!important;font-size:28px!important;touch-action:manipulation!important;box-sizing:border-box!important}
+body.freeLobby #fpTrainingBack#fpTrainingBack:not([hidden]){width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;max-width:48px!important;touch-action:manipulation!important}
+body.freeLobby #fpTrainingBack svg{width:26px!important;height:26px!important}
+body.freeLobby #fp39Bar#fp39Bar#fp39Bar #fpFoldGrid:not([hidden]){grid-auto-rows:minmax(44px,auto)!important;max-height:calc(var(--fpH) * .62)!important}
+body.freeLobby #fp39Bar#fp39Bar#fp39Bar #fpFoldGrid > button{min-height:44px!important;font-size:12px!important}
+</style>
