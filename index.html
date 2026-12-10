@@ -255,7 +255,7 @@ window.fi50Hurt=n=>{let r=window.fi50Dive()?window.fi50Rate(14,.10):0;if(r&&n>0)
 
 <!-- FI MODULE 003 SCRIPT 003 | legacy / inline -->
 <script>
-const GAME_VERSION = "Ver.2.0 α57.7";
+const GAME_VERSION = "Ver.2.0 α57.11";
 const fpDesktop = matchMedia('(hover: hover) and (pointer: fine)');
 function fpViewport371(){const vv=window.visualViewport;const v=vv&&Math.abs(vv.scale-1)<.02?vv:null;const w=Math.max(1,Math.floor(Math.min(innerWidth||Infinity,v?.width||Infinity))),h=Math.max(1,Math.floor(Math.min(innerHeight||Infinity,v?.height||Infinity)));return fpDesktop.matches?{w,h,rot:false,physicalW:w}:{w:Math.max(w,h),h:Math.min(w,h),rot:h>w,physicalW:w};}
 function fpLayout371(){const v=fpViewport371(),r=document.documentElement;r.classList.toggle('fpRot371',v.rot);r.style.setProperty('--fpW',v.w+'px');r.style.setProperty('--fpH',v.h+'px');}
@@ -865,7 +865,7 @@ new MutationObserver(updatePreview).observe(equipment,{attributes:true,attribute
 <style>.fpStars{display:inline-block;font-weight:900;color:var(--star)}.fpStars.r5{background:linear-gradient(100deg,#ff8495,#ffd477,#8ce8a5,#78d9ff,#d99bff);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 /* CSS section 05 */
 
-#fpGearInfo{background:#203644;border:1px solid #496575;border-radius:12px;padding:12px;margin:8px 0 12px;color:#eaf8ff;line-height:1.6}#fpGearInfo h3{margin:0 0 5px;font-size:15px}#fpGearInfo p{margin:5px 0;font-size:12px}#fpGearInfo small{display:block;margin-top:8px}#fpGearInfo .fpTag{color:#8ee6f4;font-size:11px;font-weight:700}#fpGearInfo .fpBonus{border-top:1px solid #496575;padding-top:7px;margin-top:8px}
+#fpGearInfo{background:#203644;border:1px solid #496575;border-radius:12px;padding:12px;margin:8px 0 12px;color:#eaf8ff;line-height:1.6}#fpGearInfo h3{margin:0 0 5px;font-size:15px}#fpGearInfo p{margin:5px 0;font-size:12px}#fpGearInfo small{display:block;margin-top:8px}#fpGearInfo .fpTag{color:#8ee6f4;font-size:11px;font-weight:700}
 </style>
 
 <!-- FP 009 | SCRIPT | Legacy gameplay / UI layer -->
@@ -873,7 +873,7 @@ new MutationObserver(updatePreview).observe(equipment,{attributes:true,attribute
 
 <!-- FI MODULE 011 SCRIPT 007 | legacy / inline -->
 <script>
-(()=>{const info={spray:['連続放水型','水を連続して放つ基本消火装備。扱いやすく、移動しながら消火活動を続けられる。','日常的な消火・地面の塗り広げ'],blast:['拡散消火型','水の広がりを活用する消火装備。連続放水型とは異なるリズムで水を放つ。','まとまった火災の消火'],hot:['パルス型','水のパルスを放つ特殊消火装備。スプラッシュキャノンとは異なる放水間隔を持つ。','断続的な消火活動'],charger:['チャージ型','水のエネルギーを蓄えて放つ消火装備。チャージ操作が特徴。','離れた火災への消火'],dual:['ツイン型','二つの放水ユニットを備えた消火装備。スライド操作に対応する。','移動を伴う消火活動']};window.fi27Defaults=info;const el=document.createElement('section');el.id='fpGearInfo';document.getElementById('growthCards').before(el);const prev=growthRender;function renderInfo(){const sel=document.getElementById('gearChoice'),a=info[sel.value];if(!a)return;el.replaceChildren();const h=document.createElement('h3');fpStars(h,growthChoice,' '+sel.selectedOptions[0].textContent);el.append(h);for(const [cls,txt] of [['fpTag',a[0]],['',a[1]],['','得意な場面：'+a[2]],['fpBonus','レアリティ消火補正：+'+((growthChoice-1)*12)+'%']]){const p=document.createElement('p');p.className=cls;p.textContent=txt;el.append(p)}const note=document.createElement('small');note.textContent='装備の説明はゲーム内の消火アクションを示します。';el.append(note)}growthRender=function(){prev();renderInfo()};document.getElementById('gearChoice').addEventListener('change',renderInfo);window.fi27Refresh=renderInfo;renderInfo();})();
+(()=>{const info={spray:['連続放水型','水を連続して放つ基本消火装備。扱いやすく、移動しながら消火活動を続けられる。','日常的な消火・地面の塗り広げ'],blast:['拡散消火型','水の広がりを活用する消火装備。連続放水型とは異なるリズムで水を放つ。','まとまった火災の消火'],hot:['パルス型','水のパルスを放つ特殊消火装備。スプラッシュキャノンとは異なる放水間隔を持つ。','断続的な消火活動'],charger:['チャージ型','水のエネルギーを蓄えて放つ消火装備。チャージ操作が特徴。','離れた火災への消火'],dual:['ツイン型','二つの放水ユニットを備えた消火装備。スライド操作に対応する。','移動を伴う消火活動']};window.fi27Defaults=info;const el=document.createElement('section');el.id='fpGearInfo';document.getElementById('growthCards').before(el);const prev=growthRender;function renderInfo(){const sel=document.getElementById('gearChoice'),a=info[sel.value];if(!a)return;el.replaceChildren();const h=document.createElement('h3');fpStars(h,growthChoice,' '+sel.selectedOptions[0].textContent);el.append(h);for(const [cls,txt] of [['fpTag',a[0]],['',a[1]],['','得意な場面：'+a[2]]]){const p=document.createElement('p');p.className=cls;p.textContent=txt;el.append(p)}const note=document.createElement('small');note.textContent='装備の説明はゲーム内の消火アクションを示します。';el.append(note)}growthRender=function(){prev();renderInfo()};document.getElementById('gearChoice').addEventListener('change',renderInfo);window.fi27Refresh=renderInfo;renderInfo();})();
 </script>
 
 <!-- FP 010 | STYLE | Legacy layout / theme layer -->
@@ -3017,7 +3017,7 @@ body.fpRaidClean :is(#waveClock,#energyReadout,#growthHud,#fp5Device,#fpDungeonH
 <script>(()=>{
 const panel=document.getElementById('growthPanel'),summary=document.createElement('div');summary.id='fp142Summary';panel.append(summary);
 const prev=growthRender;growthRender=function(){prev();const e=growth.econ14||{},i=[0,100,300,700,1200,1800].filter(v=>(e.appraisal||0)>=v).length-1;summary.innerHTML='<div><div class="fp142Line"><b>'+growthLevel()+'</b><span>HP '+growthHP()+'</span><span>攻撃 '+growthAttack()+'</span></div><progress max="'+growthNeed()+'" value="'+(growth.lv>=1049?growthNeed():growth.xp)+'"></progress><div class="fp142Line"><span>EXP '+(growth.lv>=1049?'MAX':Math.floor(growth.xp)+' / '+growthNeed())+'</span><span>タンク '+growth.tank+'/10</span></div></div><div><div class="fp142Line"><span>蒼晶のかけら <b>'+growth.materials+'</b></span><span>クリスタル <b>'+(e.crystals||0)+'</b></span></div><div class="fp142Line"><span>冷却エネルギー '+(growth.coolingEnergy||0)+'</span><span>'+['新米探索者','初級探索者','熟練探索者','上級探索者','蒼空の開拓者','伝説の探索者'][i]+' +'+[0,10,25,50,75,100][i]+'%</span></div></div>';
-const info=document.getElementById('fpGearInfo');if(info&&!info.querySelector('.fpBonus')){const bonus=document.createElement('p');bonus.className='fpBonus';bonus.textContent='消火補正 +'+((growthChoice-1)*12)+'%';info.append(bonus)}const cards=document.getElementById('growthCards');for(const b of cards.querySelectorAll('button[data-weapon-kind]')){const kind=b.dataset.weaponKind,r=Number(b.dataset.weaponRarity);if(!kind||!window.fpDropModel11)continue;const c=document.createElement('canvas');c.width=150;c.height=65;c.className='fp143Thumb';try{window.fpDropModel11(c.getContext('2d'),75,31,36,kind,null,.12,r);b.prepend(c)}catch(err){}const nm=b.querySelector('.fpCardName');if(nm){nm.textContent=({spray:'ハイドロライフル',blast:'スプラッシュキャノン',hot:'パルスキャノン',charger:'クライオビーム',dual:'ツインジェット'})[kind]||nm.textContent;}}};
+const cards=document.getElementById('growthCards');for(const b of cards.querySelectorAll('button[data-weapon-kind]')){const kind=b.dataset.weaponKind,r=Number(b.dataset.weaponRarity);if(!kind||!window.fpDropModel11)continue;const c=document.createElement('canvas');c.width=150;c.height=65;c.className='fp143Thumb';try{window.fpDropModel11(c.getContext('2d'),75,31,36,kind,null,.12,r);b.prepend(c)}catch(err){}const nm=b.querySelector('.fpCardName');if(nm){nm.textContent=({spray:'ハイドロライフル',blast:'スプラッシュキャノン',hot:'パルスキャノン',charger:'クライオビーム',dual:'ツインジェット'})[kind]||nm.textContent;}}};
 const hit=growthHit;growthHit=function(q,d){const v=hit(q,d);const damage=Math.max(0,Math.round(v.damage??weapon.damage));q.fp142HitDamage=damage;return {...v,damage};};growthRender();
 })();</script>
 
@@ -3080,7 +3080,7 @@ const toolbar=document.createElement('div');toolbar.id='fp144Toolbar';toolbar.in
 const names=['ハイドロライフル','スプラッシュキャノン','パルスキャノン','クライオビーム','ツインジェット'];const colors=['#aab8c0','#80c69b','#78b8ed','#b99ae9','#f0ce78'];
 const iconCache=new Map();function icon(i,r){const k=i+':'+r;if(!iconCache.has(k)){const cv=document.createElement('canvas');cv.width=180;cv.height=100;const c=cv.getContext('2d');const kinds=['spray','blast','hot','charger','dual'];if(window.fpDropModel11){window.fpDropModel11(c,90,49,45,kinds[i],null,.35,r);iconCache.set(k,cv.toDataURL())}}return '<img class="fp144Icon" alt="" src="'+(iconCache.get(k)||'')+'">'}
 function refresh(){let n=0;for(const b of cards.querySelectorAll('button[data-weapon-kind]')){if(b.dataset.weaponOwned!=='true')continue;n++;if(b.querySelector('img.fp144Icon,canvas.fp144Icon'))continue;b.querySelectorAll('.fp144Icon').forEach(x=>x.remove());const opts=[...$('gearChoice').options],i=Math.max(0,opts.findIndex(o=>o.value===b.dataset.weaponKind)),r=Number(b.dataset.weaponRarity)||1;b.querySelectorAll('canvas').forEach(x=>x.remove());const cv=document.createElement('canvas');cv.className='fp144Icon';cv.width=360;cv.height=200;b.prepend(cv);if(window.fpDropModel11){const ctx=cv.getContext('2d');ctx.scale(2,2);ctx.translate(90,48);ctx.rotate(-.12);window.fpDropModel11(ctx,0,0,55,b.dataset.weaponKind,null,.35,r)}else{cv.remove();b.insertAdjacentHTML('afterbegin',icon(i,r))}let nm=b.querySelector('.fpCardName');if(!nm){nm=document.createElement('span');nm.className='fpCardName';b.append(nm)}nm.textContent=names[i]||opts[i]?.textContent||b.title;}
-toolbar.firstElementChild.textContent='所持武器 '+(growth.inventory?.length||n)+' / 300';const info=$('fpGearInfo');if(info){for(const x of info.querySelectorAll('p')){if(/得意|注意|現在の装備/.test(x.textContent))x.style.display='none'}let bonus=info.querySelector('.fpBonus');if(!bonus){bonus=document.createElement('p');bonus.className='fpBonus';info.append(bonus)}bonus.textContent='消火補正 +'+((growthChoice-1)*12)+'%';}}
+toolbar.firstElementChild.textContent='所持武器 '+(growth.inventory?.length||n)+' / 300';const info=$('fpGearInfo');if(info){for(const x of info.querySelectorAll('p')){if(/得意|注意|現在の装備/.test(x.textContent))x.style.display='none'}}}
 const old=growthRender;growthRender=function(){old();refresh()};new MutationObserver(()=>{refresh()}).observe(cards,{childList:true});refresh();
 })();</script>
 
@@ -3964,7 +3964,7 @@ body.freeLobby #fp39Bar[hidden]{display:none!important}
 <!-- FP SCRIPT 68: 折りたたみメニュー -->
 
 <!-- FI MODULE 149 SCRIPT 066 | fpFoldMenuScript -->
-<script id="fpFoldMenuScript">(()=>{const bar=document.getElementById('fp39Bar');if(!bar)return;const toggle=document.createElement('button'),grid=document.createElement('div');toggle.id='fpFoldToggle';toggle.type='button';grid.id='fpFoldGrid';for(const child of [...bar.children])grid.append(child);bar.append(toggle,grid);function set(open){grid.hidden=!open;toggle.textContent=open?'↓':'↑';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'メニューを収納':'メニューを展開')}set(false);toggle.onclick=()=>set(grid.hidden);grid.addEventListener('click',e=>{if(e.target.closest('button'))set(false)});new MutationObserver(()=>{for(const child of [...bar.children])if(child!==toggle&&child!==grid)grid.append(child);if(bar.hidden||!document.body.classList.contains('freeLobby'))set(false)}).observe(bar,{childList:true,attributes:true,attributeFilter:['hidden']});new MutationObserver(()=>{if(!document.body.classList.contains('freeLobby'))set(false)}).observe(document.body,{attributes:true,attributeFilter:['class']});})();</script>
+<script id="fpFoldMenuScript">(()=>{const bar=document.getElementById('fp39Bar');if(!bar)return;const toggle=document.createElement('button'),grid=document.createElement('div');toggle.id='fpFoldToggle';toggle.type='button';grid.id='fpFoldGrid';for(const child of [...bar.children])grid.append(child);bar.append(toggle,grid);function set(open){grid.hidden=!open;toggle.textContent=open?'閉じる ↓':'メニュー ↑';toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'メニューを収納':'メニューを展開')}set(false);toggle.onclick=()=>set(grid.hidden);grid.addEventListener('click',e=>{if(e.target.closest('button'))set(false)});new MutationObserver(()=>{for(const child of [...bar.children])if(child!==toggle&&child!==grid)grid.append(child);if(bar.hidden||!document.body.classList.contains('freeLobby'))set(false)}).observe(bar,{childList:true,attributes:true,attributeFilter:['hidden']});new MutationObserver(()=>{if(!document.body.classList.contains('freeLobby'))set(false)}).observe(document.body,{attributes:true,attributeFilter:['class']});})();</script>
 
 <!-- FP STYLE 84: fpWeaponClarity2026 -->
 
@@ -4022,7 +4022,7 @@ const old=growthRender;growthRender=function(){old();refresh()};growthRender();
 #growthPanel.fp144 #fpWorkshopDetails .fpPowerLine{font-size:12px!important;line-height:1.25!important;padding:4px 7px!important;margin:0!important}
 #growthPanel.fp144 #fpGearInfo>h3{display:none!important}
 #growthPanel.fp144 #fpGearInfo>p{font-size:11px!important;line-height:1.35!important;margin:4px 0!important}
-#growthPanel.fp144 #fpGearInfo .fpBonus{font-weight:700!important;color:#a9e9fa!important}
+
 #growthPanel.fp144 #fpCleanActions{flex-shrink:0!important}
 </style>
 
@@ -4996,7 +4996,7 @@ const apply=add('貼り付けたデータを復元',()=>{if(!area.value.trim()){
 
 <style id="fi531HomeControls">
 body.freeLobby #assistOpen#assistOpen:not([hidden]){width:72px!important;height:72px!important;min-width:72px!important;min-height:72px!important;max-width:none!important;max-height:none!important;touch-action:manipulation!important;box-sizing:border-box!important}
-body.freeLobby #fp39Bar #fpFoldToggle#fpFoldToggle{width:82px!important;min-width:82px!important;height:44px!important;min-height:44px!important;font-size:28px!important;touch-action:manipulation!important;box-sizing:border-box!important}
+body.freeLobby #fp39Bar #fpFoldToggle#fpFoldToggle{width:124px!important;min-width:124px!important;max-width:124px!important;height:44px!important;min-height:44px!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;white-space:nowrap!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:0 8px!important;letter-spacing:0!important;overflow:hidden!important;touch-action:manipulation!important;box-sizing:border-box!important}
 body.freeLobby #fpTrainingBack#fpTrainingBack:not([hidden]){width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;max-width:48px!important;touch-action:manipulation!important}
 body.freeLobby #fpTrainingBack svg{width:26px!important;height:26px!important}
 body.freeLobby #fp39Bar#fp39Bar#fp39Bar #fpFoldGrid:not([hidden]){grid-auto-rows:minmax(44px,auto)!important;max-height:calc(var(--fpH) * .62)!important}
@@ -5169,4 +5169,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 #fp152Equip#fp152Equip .relicGrid{min-height:0!important;grid-auto-rows:44px!important;overflow-y:auto!important}
 #fp152Equip#fp152Equip .relicGrid .eqCard{min-height:0!important;overflow:hidden!important}
 #fp152Equip#fp152Equip .relicGrid .eqCard svg{width:30px!important;height:30px!important;max-height:30px!important;flex:none!important}
+</style>
+<style id="fi579RelicLayout">
+#fp152Equip#fp152Equip .relicRight > .eqPreview{display:none!important;}
+#fp152Equip#fp152Equip .relicRight > .eqDetail{flex:1 1 0!important;min-height:0!important;margin-top:0!important;padding:8px 10px!important;overflow-y:auto!important;}
+#fp152Equip#fp152Equip .relicRight > .relicActions{flex:none!important;}
 </style>
