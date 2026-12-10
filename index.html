@@ -255,7 +255,7 @@ window.fi50Hurt=n=>{let r=window.fi50Dive()?window.fi50Rate(14,.10):0;if(r&&n>0)
 
 <!-- FI MODULE 003 SCRIPT 003 | legacy / inline -->
 <script>
-const GAME_VERSION = "Ver.2.0 α58";
+const GAME_VERSION = "Ver.2.0 α58.1";
 const fpDesktop = matchMedia('(hover: hover) and (pointer: fine)');
 function fpViewport371(){const vv=window.visualViewport;const v=vv&&Math.abs(vv.scale-1)<.02?vv:null;const w=Math.max(1,Math.floor(Math.min(innerWidth||Infinity,v?.width||Infinity))),h=Math.max(1,Math.floor(Math.min(innerHeight||Infinity,v?.height||Infinity)));return fpDesktop.matches?{w,h,rot:false,physicalW:w}:{w:Math.max(w,h),h:Math.min(w,h),rot:h>w,physicalW:w};}
 function fpLayout371(){const v=fpViewport371(),r=document.documentElement;r.classList.toggle('fpRot371',v.rot);r.style.setProperty('--fpW',v.w+'px');r.style.setProperty('--fpH',v.h+'px');}
@@ -328,7 +328,7 @@ body{background:#0b1723}#hud{top:12px;left:14px;display:grid;gap:5px;padding:10p
 #waveNotice{box-shadow:none!important}
 #specialBurst{position:fixed;left:max(14px,env(safe-area-inset-left));top:82px;width:54px;height:54px;border:2px solid #9cecff;border-radius:50%;background:#203d50;color:#e8fbff;font-size:22px;z-index:12;line-height:1}#specialBurst small{display:block;font-size:12px}#specialBurst:disabled{opacity:.35}#specialBurst[hidden]{display:none!important}#waveClock:before{letter-spacing:.08em;font-size:clamp(9px,calc(var(--fpW) * 0.018),13px)}#waveNotice b{white-space:nowrap}#waveNotice{pointer-events:none}
 /* 3.5.0-alpha.13: native menu scrolling; gameplay gestures remain isolated */
-html,body{touch-action:auto!important}
+html,body{touch-action:pan-x pan-y!important;overscroll-behavior:none}
 #c,#stick,#stick *,#aim,#aim *,#morph,#jump,#coreThrow{touch-action:none!important}
 #lobby,#releaseGuide,#resultScreen{overflow-y:auto!important;overflow-x:hidden;align-items:start!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y!important}
 #lobby article,#releaseGuide article,#resultCard{margin:0 auto!important;min-height:0;max-width:100%;flex-shrink:0}
@@ -5007,7 +5007,7 @@ body.freeLobby #fp39Bar#fp39Bar#fp39Bar #fpFoldGrid > button{min-height:44px!imp
 <script id="fi532SortieJS">(()=>{const $=id=>document.getElementById(id),direct=$('fpDirectSortie'),retry=$('resultRetry'),home=$('resultHome'),result=$('resultScreen');if(!direct||!retry||!home||!result)return;const panel=document.createElement('div');panel.id='fi532Sortie';panel.hidden=true;panel.innerHTML='<section role="dialog" aria-label="出撃"><b>出撃</b><small></small><button data-retry>再出撃</button><button data-map>ステージ選択</button><button data-close>戻る</button></section>';result.parentElement.append(panel);let previous=null,fromResult=false;const originalHome=home.onclick,originalDirect=direct.onclick;function capture(){return window.fi532EndlessRetry?.()||window.fi532StageRetry?.()||null}function show(inResult){fromResult=inResult;panel.querySelector('small').textContent=previous?.label||'';panel.querySelector('[data-retry]').hidden=!previous;panel.hidden=false}function close(){panel.hidden=true}panel.querySelector('[data-close]').onclick=close;panel.querySelector('[data-map]').onclick=()=>{close();if(fromResult){result.hidden=true;openFreeLobby();fp39Map()}else originalDirect?.call(direct)};panel.querySelector('[data-retry]').onclick=()=>{if(!previous)return;close();result.hidden=true;const grid=$('fpFoldGrid');if(grid)grid.hidden=true;previous.start()};home.onclick=function(e){previous=capture()||previous;return originalHome?.call(this,e)};retry.textContent='出撃';retry.onclick=()=>{previous=capture()||previous;show(true)};direct.onclick=()=>{const grid=$('fpFoldGrid');if(grid)grid.hidden=true;if(previous)show(false);else originalDirect?.call(direct)};})();</script>
 
 <style id="fi533ScrollCSS">
-html,body{touch-action:auto!important}
+html,body{touch-action:pan-x pan-y!important;overscroll-behavior:none}
 #fp152Equip,#fp39Menu,#fp38List,#fp38Detail,#fpPlusPanel,#fp16Ship,#fpItemsPanel,#settings{overscroll-behavior:contain}
 </style><script id="fi533Scroll">(()=>{
 const roots='#fpPowerWorkshop,#fp38Vault,#fi14Overlay,#fi56Dismantle,#fp152Equip,#fp39Menu,#fp38List,#fp38Detail,#fpPlusPanel,#fp16Ship,#fpItemsPanel,#settings,[id*="Encycl"],[id*="Book"]';
@@ -5175,3 +5175,5 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 #fp152Equip#fp152Equip .relicRight > .eqDetail{flex:1 1 0!important;min-height:0!important;margin-top:0!important;padding:8px 10px!important;overflow-y:auto!important;}
 #fp152Equip#fp152Equip .relicRight > .relicActions{flex:none!important;}
 </style>
+
+<script id="fi581ViewportGuard">(()=>{const opt={capture:true,passive:false};function guard(e){if(e.touches.length>1&&e.cancelable)e.preventDefault()}window.addEventListener('touchstart',guard,opt);window.addEventListener('touchmove',guard,opt);for(const type of ['gesturestart','gesturechange','gestureend'])window.addEventListener(type,e=>{if(e.cancelable)e.preventDefault()},opt);function schedule(){if(window.visualViewport&&Math.abs(window.visualViewport.scale-1)>.02)return;window.dispatchEvent(new Event('resize'))}window.addEventListener('pageshow',schedule);document.addEventListener('visibilitychange',()=>{if(!document.hidden)schedule()});})();</script>
